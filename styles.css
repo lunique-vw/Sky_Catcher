@@ -198,3 +198,13 @@ button:hover {
     color: white;
     margin-top: 24px;
 }
+
+/* Change 9: improve visibility to the bat and messages */
+#bat {
+    border: 2px solid white;
+}
+
+.message-area {
+    font-weight: bold;
+}
+/* End change 9 */
